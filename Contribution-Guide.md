@@ -4,7 +4,7 @@ Please read the following in full before making a contribution
 * Pull Requests will be reviewed before being merged and you may be asked to make revisions
 
 
-## 1. Pick Up An Issue
+## Pickng Up An Issue
 * Browse issues and find one you feel comfortable with working
 * Look at the DoD (Definition of Done) to see what needs to be done for the issue to be considered complete
 * Comment on the issue and ask to be assigned
